@@ -1,0 +1,178 @@
+/* --- コンテナ全体 --- */
+.works-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 24px;
+  font-family: "Helvetica Neue", Arial, "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", メイリオ, Meiryo, sans-serif;
+  color: #ffffff;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 40px;
+  letter-spacing: 0.05em;
+  color: #1a1a1a;
+}
+
+.work-card {
+  background-color: #23272e;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.15);
+  margin-bottom: 40px;
+}
+
+/* --- 横スクロールエリア --- */
+.screenshots-scroll-container {
+  width: 100%;
+  overflow-x: auto;
+  padding: 32px 24px 20px;
+  background-color: #f4f6f8;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* カスタムスクロールバー */
+.screenshots-scroll-container::-webkit-scrollbar {
+  height: 8px;
+}
+.screenshots-scroll-container::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: 4px;
+}
+
+.screenshots-track {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+  width: max-content;
+  margin: 0 auto;
+}
+
+.screenshot-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 160px;
+  flex-shrink: 0;
+}
+
+.screenshot-item.large {
+  width: 320px;
+}
+
+.screenshot-item img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  object-fit: cover;
+  border: 1px solid #e2e8f0;
+}
+
+.screenshot-item .caption {
+  font-size: 0.75rem;
+  color: #64748b;
+  margin-top: 8px;
+  text-align: center;
+  font-weight: 600;
+}
+
+.work-info {
+  padding: 32px 24px 40px;
+  text-align: center;
+  background-color: #23272e;
+}
+
+.work-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.work-catchphrase {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.work-description {
+  font-size: 0.95rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.work-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background-color: #4c78cd;
+  color: #ffffff;
+  border: 1px solid #4c78cd;
+}
+
+.btn-primary:hover {
+  background-color: #3b63b3;
+}
+
+.btn-outline {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.btn-outline:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  border-color: #ffffff;
+}
+
+.back-link {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.back-link a {
+  color: #64748b;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.back-link a:hover {
+  text-decoration: underline;
+}
+
+
+/* --- レスポンシブ対応 --- */
+@media (max-width: 768px) {
+  .work-catchphrase {
+    font-size: 1.05rem;
+  }
+  .work-buttons {
+    flex-direction: column;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
