@@ -12,6 +12,10 @@ const mix = require('laravel-mix');
  */
 
 mix.js('resources/js/app.js', 'public/js')
-    .postCss('resources/css/app.css', 'public/css', [
-        //
-    ]);
+    .postCss('resources/css/app.css', 'public/css')
+    .postCss('resources/css/common.css', 'public/css')
+    .postCss('resources/css/contact.css', 'public/css')
+    .postCss('resources/css/products.css', 'public/css')
+    .postCss('resources/css/profile.css', 'public/css')
+    .postCss('resources/css/top.css', 'public/css');
+

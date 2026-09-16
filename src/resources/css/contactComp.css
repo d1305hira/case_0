@@ -1,0 +1,98 @@
+/* ==========================================
+   全体コンテナ・基本設定
+   ========================================== */
+body {
+  background-color: #f8fafc;
+  color: #334155;
+}
+
+.page-content {
+  max-width: 640px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+/* 完了メッセージカード */
+.complete-card {
+  background: #ffffff;
+  padding: 48px 32px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);
+  text-align: center;
+}
+
+/* 完了チェックアイコン */
+.check-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  background-color: #f0fdf4;
+  color: #16a34a;
+  border-radius: 50%;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.complete-card h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+  letter-spacing: 0.03em;
+}
+
+.complete-card p {
+  color: #475569;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 36px;
+}
+
+/* ==========================================
+   トップへ戻るボタン
+   ========================================== */
+.home-btn-wrapper {
+  text-align: center;
+}
+
+.home-btn {
+  display: inline-block;
+  width: 100%;
+  max-width: 240px;
+  padding: 12px 24px;
+  background-color: #0f172a;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+  transition: all 0.2s ease;
+}
+
+.home-btn:hover {
+  background-color: #1e293b;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.25);
+}
+
+/* ==========================================
+   レスポンシブ対応
+   ========================================== */
+@media (max-width: 640px) {
+  .page-content {
+    margin: 30px auto;
+  }
+
+  .complete-card {
+    padding: 36px 20px;
+  }
+
+  .complete-card h1 {
+    font-size: 1.5rem;
+  }
+}

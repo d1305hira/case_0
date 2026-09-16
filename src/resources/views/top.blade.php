@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>HOME (トップページ)</title>
-  <link rel="stylesheet" href="{{ asset('css/top.css') }}">
+  @vite('resources/css/top.css')
 </head>
 <body>
   <header class="hero-header" style="background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.45)), url('{{ asset('images/work_image.jpg') }}');">

@@ -1,0 +1,207 @@
+/* ==========================================
+   全体コンテナ・基本設定
+   ========================================== */
+body {
+  background-color: #f8fafc;
+  color: #334155;
+}
+
+.page-con {
+  max-width: 760px;
+  margin: 40px auto;
+  padding: 48px 40px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);
+}
+
+.top {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+  text-align: center;
+  letter-spacing: 0.03em;
+}
+
+.page-con > p {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 36px;
+  font-size: 0.95rem;
+}
+
+/* ==========================================
+   フォームテーブルレイアウト
+   ========================================== */
+.form-group table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 24px;
+}
+
+.form-group td.left {
+  width: 32%;
+  vertical-align: top;
+  padding-top: 10px;
+  padding-right: 16px;
+}
+
+.form-group td.right {
+  width: 68%;
+  vertical-align: top;
+}
+
+/* ラベル ＆ 必須バッジ */
+label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  color: #0f172a;
+  font-size: 0.95rem;
+}
+
+.badge-required {
+  display: inline-block;
+  background-color: #ef4444;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 2px 6px;
+  border-radius: 4px;
+  line-height: 1.2;
+}
+
+/* ==========================================
+   入力フィールド共通スタイル
+   ========================================== */
+input[type="text"],
+input[type="tel"],
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: #0f172a;
+  background-color: #ffffff;
+  transition: all 0.2s ease;
+  outline: none;
+  box-sizing: border-box;
+}
+
+input[type="text"]::placeholder,
+input[type="tel"]::placeholder,
+textarea::placeholder {
+  color: #94a3b8;
+}
+
+input[type="text"]:focus,
+input[type="tel"]:focus,
+textarea:focus {
+  border-color: #3b82f6;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* 複数入力欄のグループ化（Flexbox） */
+.input-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.email_domain,
+.email_tld {
+  flex: 1;
+}
+
+.at-mark,
+.hyphen {
+  color: #64748b;
+  font-weight: 600;
+  user-select: none;
+}
+
+.tel1, .tel2, .tel3 {
+  flex: 1;
+  text-align: center;
+}
+
+textarea {
+  height: 160px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+/* エラーメッセージ */
+.error {
+  display: block;
+  color: #ef4444;
+  font-size: 0.85rem;
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+/* ==========================================
+   送信ボタン
+   ========================================== */
+.form-button {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  margin: 36px auto 0;
+  padding: 14px 24px;
+  background-color: #0f172a; /* PROFILEバッジ等に合わせた深みのあるネイビー */
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+  transition: all 0.2s ease;
+}
+
+.form-button:hover {
+  background-color: #1e293b;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.25);
+}
+
+/* ==========================================
+   レスポンシブ対応 (スマホ表示)
+   ========================================== */
+@media (max-width: 640px) {
+  .page-con {
+    padding: 28px 20px;
+    margin: 20px 16px;
+  }
+
+  .form-group table,
+  .form-group tbody,
+  .form-group tr,
+  .form-group td {
+    display: block;
+    width: 100%;
+  }
+
+  .form-group td.left {
+    width: 100%;
+    padding-right: 0;
+    padding-top: 0;
+    margin-bottom: 8px;
+  }
+
+  .form-group td.right {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .form-group table {
+    border-spacing: 0;
+  }
+}

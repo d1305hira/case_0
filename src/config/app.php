@@ -232,4 +232,7 @@ return [
 
     ],
 
+    'demo_case2_admin_url' => env('DEMO_CASE2_ADMIN_URL', 'http://localhost:8001/admin/login'),
+    'demo_case2_user_url' => env('DEMO_CASE2_USER_URL', 'http://localhost:8001/login'),
+
 ];
